@@ -1,0 +1,5 @@
+*.env
+.env.*
+.credentials*
+settings.local.json
+*.local
